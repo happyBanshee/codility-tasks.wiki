@@ -11,6 +11,7 @@ For example, in array A such that:
 * the element at index 5 has value 7 and is unpaired.
 Write a function:
 
+
     class Solution { public int solution(int[] A); }
 
 that, given an array A consisting of N integers fulfilling the above conditions, returns the value of the unpaired element.
